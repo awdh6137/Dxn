@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DXN اليمن | صحتك ومستقبلك</title>
+
+    <style>
+        :root {
+            --green: #2d7a3a;
+            --blue: #1a4a7c;
+            --yellow: #f9d423;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: var(--blue);
+            color: var(--white);
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--yellow);
+        }
+
+        nav {
+            background: var(--green);
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ),
+            url('https://via.placeholder.com/1200x400');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .about,
+        .products {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--green);
+            border-right: 5px solid var(--yellow);
+            padding-right: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--green);
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--blue);
+        }
+
+        /* ⭐ تنسيق الصورة داخل الكرت */
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: var(--blue);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: var(--yellow);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .designer {
+            text-align: center;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>DXN اليمن - عالم من الصحة والرخاء</h1>
+</header>
+
+<nav>
+    <a href="#about">عن الشركة</a>
+    <a href="#products">المنتجات</a>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+
+<section class="hero">
+    <h2>مرحباً بكم في DXN اليمن</h2>
+    <p>بوابتكم لمنتجات الطبيعة الماليزية والفرص الحقيقية</p>
+</section>
+
+<div class="container">
+
+    <section id="about" class="about">
+        <h2>عن DXN</h2>
+        <p>
+            تأسست DXN عام 1993 على يد
+            <strong>الدكتور ليم سيو جين</strong>.
+            وهي شركة عالمية رائدة في إنتاج فطر الريشي
+            والمكملات الغذائية الطبيعية.
+        </p>
+        <ul>
+            <li>المقر الرئيسي: ماليزيا</li>
+            <li>الانتشار: أكثر من 100 دولة</li>
+        </ul>
+    </section>
+
+    <section id="products" class="products">
+        <h2>أبرز منتجاتنا</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="2.jpg" alt="المكملات الغذائية">
+                <h3>المكملات الغذائية</h3>
+                <p>فطر الريشي، الإسبيرولينا، وفطر عرف الأسد.</p>
+            </div>
+
+            <div class="card">
+                <img src="3.jpg" alt="العناية الشخصية">
+                <h3>العناية الشخصية</h3>
+                <p>صابون جانوزي، معجون أسنان جانوزي، وشامبو طبيعي.</p>
+            </div>
+
+            <div class="card">
+                <img src="1.jpg" alt="المشروبات الصحية">
+                <h3>المشروبات الصحية</h3>
+                <p>قهوة لينجزي السوداء، شاي لينجزي، وعصير المورنزي.</p>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+<footer id="contact">
+    <p>
+        <a href="https://chat.whatsapp.com/HA0EMQJPes5F2VLTOtKsr9">
+            تواصل عبر الواتساب
+        </a>
+    </p>
+</footer>
+
+<p class="designer">
+    المصممة: غيداء بشير &copy; 2026
+</p>
+
+</body>
+</html>
